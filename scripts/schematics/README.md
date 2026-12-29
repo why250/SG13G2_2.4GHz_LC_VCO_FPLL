@@ -7,7 +7,7 @@ This folder archives the reproducible Python builder used to generate all **8 te
 - **Apache-2.0 (`cktir-flow`)**: `pip install cktir cktir-flow cairosvg pillow`
 - **Optional (`analog-canvas`, external AGPL-3.0 CLI)**: Clone [`why250/analog-canvas`](https://github.com/why250/analog-canvas) with Node 24 (`pnpm build`) and set:
   ```bash
-  export ANALOG_CANVAS_IMPORTER=/path/to/analog-canvas/scripts/import_cktir_geom.py
+  export ANALOG_CANVAS_CLI=/path/to/analog-canvas/scripts/canvas-local.mjs
   export NODE_BIN_DIR=/path/to/node24/bin   # optional if node 24 is already on PATH
   ```
   *(Zero `analog-canvas` source code is vendored in this repository; `rebuild_all.py` invokes the external importer purely as a subprocess via the `.geom.json` v2 contract.)*
