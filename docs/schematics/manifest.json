@@ -1,0 +1,190 @@
+{
+  "project": "SG13G2_2.4GHz_LC_VCO_FPLL",
+  "pdk": "ihp-sg13g2",
+  "sheets": [
+    {
+      "module": "BANDGAP_REF",
+      "block": "bias",
+      "description": "Brokaw/CMOS Bandgap Voltage Reference (53 devices)",
+      "spice_source": "spice/BANDGAP_REF.spice",
+      "device_count": 53,
+      "instance_count": 0,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/BANDGAP_REF.sketch.json",
+        "geom": "docs/schematics/cktir_flow/BANDGAP_REF.geom.json",
+        "svg": "docs/schematics/cktir_flow/BANDGAP_REF.svg",
+        "png": "docs/schematics/cktir_flow/BANDGAP_REF.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/BANDGAP_REF.icproj.json",
+        "svg": "docs/schematics/analog_canvas/BANDGAP_REF.svg",
+        "png": "docs/schematics/analog_canvas/BANDGAP_REF.png"
+      }
+    },
+    {
+      "module": "CHARGE_PUMP",
+      "block": "cp",
+      "description": "Differential Cascode Charge Pump (16 devices)",
+      "spice_source": "spice/CHARGE_PUMP.spice",
+      "device_count": 16,
+      "instance_count": 0,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/CHARGE_PUMP.sketch.json",
+        "geom": "docs/schematics/cktir_flow/CHARGE_PUMP.geom.json",
+        "svg": "docs/schematics/cktir_flow/CHARGE_PUMP.svg",
+        "png": "docs/schematics/cktir_flow/CHARGE_PUMP.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/CHARGE_PUMP.icproj.json",
+        "svg": "docs/schematics/analog_canvas/CHARGE_PUMP.svg",
+        "png": "docs/schematics/analog_canvas/CHARGE_PUMP.png"
+      }
+    },
+    {
+      "module": "LOOP_FILTER",
+      "block": "lf",
+      "description": "3rd-Order Passive RC Loop Filter (9 devices)",
+      "spice_source": "spice/LOOP_FILTER.spice",
+      "device_count": 9,
+      "instance_count": 0,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/LOOP_FILTER.sketch.json",
+        "geom": "docs/schematics/cktir_flow/LOOP_FILTER.geom.json",
+        "svg": "docs/schematics/cktir_flow/LOOP_FILTER.svg",
+        "png": "docs/schematics/cktir_flow/LOOP_FILTER.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/LOOP_FILTER.icproj.json",
+        "svg": "docs/schematics/analog_canvas/LOOP_FILTER.svg",
+        "png": "docs/schematics/analog_canvas/LOOP_FILTER.png"
+      }
+    },
+    {
+      "module": "PHASE_FREQ_DET",
+      "block": "pfd",
+      "description": "2-DFF + NAND2 Phase-Frequency Detector (3 stdcells)",
+      "spice_source": "spice/PHASE_FREQ_DET.spice",
+      "device_count": 0,
+      "instance_count": 3,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/PHASE_FREQ_DET.sketch.json",
+        "geom": "docs/schematics/cktir_flow/PHASE_FREQ_DET.geom.json",
+        "svg": "docs/schematics/cktir_flow/PHASE_FREQ_DET.svg",
+        "png": "docs/schematics/cktir_flow/PHASE_FREQ_DET.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/PHASE_FREQ_DET.icproj.json",
+        "svg": "docs/schematics/analog_canvas/PHASE_FREQ_DET.svg",
+        "png": "docs/schematics/analog_canvas/PHASE_FREQ_DET.png"
+      }
+    },
+    {
+      "module": "PFD_CP_LF",
+      "block": "loop",
+      "description": "Hierarchical PFD -> Charge Pump -> Loop Filter Chain (3 blocks)",
+      "spice_source": "spice/PFD_CP_LF.spice",
+      "device_count": 0,
+      "instance_count": 3,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/PFD_CP_LF.sketch.json",
+        "geom": "docs/schematics/cktir_flow/PFD_CP_LF.geom.json",
+        "svg": "docs/schematics/cktir_flow/PFD_CP_LF.svg",
+        "png": "docs/schematics/cktir_flow/PFD_CP_LF.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/PFD_CP_LF.icproj.json",
+        "svg": "docs/schematics/analog_canvas/PFD_CP_LF.svg",
+        "png": "docs/schematics/analog_canvas/PFD_CP_LF.png"
+      }
+    },
+    {
+      "module": "LC_VCO_NOIND",
+      "block": "vco",
+      "description": "2.4 GHz Complementary Cross-Coupled VCO Core without Inductor (26 devices)",
+      "spice_source": "spice/LC_VCO_NOIND.spice",
+      "device_count": 26,
+      "instance_count": 0,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/LC_VCO_NOIND.sketch.json",
+        "geom": "docs/schematics/cktir_flow/LC_VCO_NOIND.geom.json",
+        "svg": "docs/schematics/cktir_flow/LC_VCO_NOIND.svg",
+        "png": "docs/schematics/cktir_flow/LC_VCO_NOIND.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/LC_VCO_NOIND.icproj.json",
+        "svg": "docs/schematics/analog_canvas/LC_VCO_NOIND.svg",
+        "png": "docs/schematics/analog_canvas/LC_VCO_NOIND.png"
+      }
+    },
+    {
+      "module": "LC_VCO",
+      "block": "vco",
+      "description": "2.4 GHz Complementary LC-VCO with 4 nH Inductor (26 devices + 1 inductor)",
+      "spice_source": "spice/LC_VCO.spice",
+      "device_count": 26,
+      "instance_count": 1,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/LC_VCO.sketch.json",
+        "geom": "docs/schematics/cktir_flow/LC_VCO.geom.json",
+        "svg": "docs/schematics/cktir_flow/LC_VCO.svg",
+        "png": "docs/schematics/cktir_flow/LC_VCO.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/LC_VCO.icproj.json",
+        "svg": "docs/schematics/analog_canvas/LC_VCO.svg",
+        "png": "docs/schematics/analog_canvas/LC_VCO.png"
+      }
+    },
+    {
+      "module": "LC_VCO_FPLL",
+      "block": "top",
+      "description": "Top-Level 2.4 GHz Fractional-N LC-VCO PLL (6 blocks + 1 cap)",
+      "spice_source": "spice/LC_VCO_FPLL.spice",
+      "device_count": 1,
+      "instance_count": 6,
+      "cktir_flow": {
+        "status": "approved",
+        "audit_violations": 0,
+        "aesthetic_warnings": 0,
+        "sketch": "docs/schematics/cktir_flow/LC_VCO_FPLL.sketch.json",
+        "geom": "docs/schematics/cktir_flow/LC_VCO_FPLL.geom.json",
+        "svg": "docs/schematics/cktir_flow/LC_VCO_FPLL.svg",
+        "png": "docs/schematics/cktir_flow/LC_VCO_FPLL.png"
+      },
+      "analog_canvas": {
+        "status": "approved",
+        "icproj": "docs/schematics/analog_canvas/LC_VCO_FPLL.icproj.json",
+        "svg": "docs/schematics/analog_canvas/LC_VCO_FPLL.svg",
+        "png": "docs/schematics/analog_canvas/LC_VCO_FPLL.png"
+      }
+    }
+  ]
+}
